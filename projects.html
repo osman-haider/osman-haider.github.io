@@ -108,22 +108,61 @@ footer{background:var(--ink2);border-top:1px solid var(--edge);padding:32px clam
 <div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 120% 80% at 50% 50%,transparent 40%,rgba(3,6,15,.85) 100%)"></div>
 <div id="cur"></div><div id="cur-ring"></div>
 <nav>
-  <a class="nav-logo" href="/">UH.</a>
+  <a class="nav-logo" href="index.html">UH.</a>
+  <button class="mham" type="button" aria-label="Menu">☰</button>
   <ul class="nav-links">
-    <li><a href="/">Home</a></li>
-    <li><a href="services">Services</a></li>
-    <li><a href="projects" class="active">Projects</a></li>
-    <li><a href="testimonials">Reviews</a></li>
-    <li><a href="/#pricing">Pricing</a></li>
-    <li><a href="https://www.fiverr.com/usmanhaider167" target="_blank" class="nav-fv">Fiverr</a></li>
-    <li><a href="/#contact" class="nav-cta">Hire Me</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="testimonials.html">Reviews</a></li>
+    <li><a href="Usman-Haider-Resume.pdf" target="_blank" class="hov">Resume</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Hire Me</a></li>
   </ul>
 </nav>
 <div class="page-hero">
   <div class="s-eyebrow reveal">Portfolio</div>
   <h1 class="p-title reveal rd1">16 Projects. <span class="acc">Real Results.</span></h1>
   <p class="p-sub reveal rd2">AI systems, automation tools, fine-tuned models, and intelligent applications built for real clients with real outcomes.</p>
-  <a href="/" class="back-btn reveal rd1">← Back</a>
+  <a href="index.html" class="back-btn reveal rd1">← Back</a>
+</div>
+<h2 style="max-width:1400px;margin:0 auto 24px;padding:0 clamp(16px,5vw,60px);position:relative;z-index:1">Code you can read</h2>
+<div class="pr-grid" id="codeGrid">
+    <a class="pr-card hov" href="https://github.com/osman-haider/GuardedContext" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none">
+      <div style="padding:24px"><div style="font-size:2rem;margin-bottom:12px">🩺</div>
+      <h3 style="color:var(--ice);font-size:1.05rem;margin-bottom:10px">GuardedContext</h3><p style="color:var(--silver2);font-size:.88rem">Guardrail and multi-model routing layer that checks AI answers to health questions for four failure types, such as missed urgency.</p>
+      <div class="pr-tags" style="margin-top:16px"><span class="pr-tag">Python</span><span class="pr-tag">LLM evaluation</span><span class="pr-tag">Guardrails</span></div>
+      <div style="margin-top:16px;color:var(--gold);font-weight:700;font-size:.82rem">View code on GitHub →</div></div>
+    </a>
+    <a class="pr-card hov" href="https://github.com/osman-haider/SignalNoise" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none">
+      <div style="padding:24px"><div style="font-size:2rem;margin-bottom:12px">🔎</div>
+      <h3 style="color:var(--ice);font-size:1.05rem;margin-bottom:10px">SignalNoise</h3><p style="color:var(--silver2);font-size:.88rem">Compares keyword search with hybrid search plus LLM query disambiguation, measured with precision, recall and NDCG.</p>
+      <div class="pr-tags" style="margin-top:16px"><span class="pr-tag">Python</span><span class="pr-tag">Hybrid search</span><span class="pr-tag">Evaluation</span></div>
+      <div style="margin-top:16px;color:var(--gold);font-weight:700;font-size:.82rem">View code on GitHub →</div></div>
+    </a>
+    <a class="pr-card hov" href="https://github.com/osman-haider/company-record-match" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none">
+      <div style="padding:24px"><div style="font-size:2rem;margin-bottom:12px">🏢</div>
+      <h3 style="color:var(--ice);font-size:1.05rem;margin-bottom:10px">company-record-match</h3><p style="color:var(--silver2);font-size:.88rem">Matches company records across two lists and says why each pair matched. Tested on a small made-up sample.</p>
+      <div class="pr-tags" style="margin-top:16px"><span class="pr-tag">Python</span><span class="pr-tag">Entity resolution</span><span class="pr-tag">Data quality</span></div>
+      <div style="margin-top:16px;color:var(--gold);font-weight:700;font-size:.82rem">View code on GitHub →</div></div>
+    </a>
+    <a class="pr-card hov" href="https://github.com/osman-haider/prepublish-check" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none">
+      <div style="padding:24px"><div style="font-size:2rem;margin-bottom:12px">✅</div>
+      <h3 style="color:var(--ice);font-size:1.05rem;margin-bottom:10px">prepublish-check</h3><p style="color:var(--silver2);font-size:.88rem">A cheap automatic check across many static sites before a person or an agent spends time reviewing them.</p>
+      <div class="pr-tags" style="margin-top:16px"><span class="pr-tag">Python</span><span class="pr-tag">Automation</span><span class="pr-tag">Testing</span></div>
+      <div style="margin-top:16px;color:var(--gold);font-weight:700;font-size:.82rem">View code on GitHub →</div></div>
+    </a>
+    <a class="pr-card hov" href="https://github.com/osman-haider/farm-list-diff" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none">
+      <div style="padding:24px"><div style="font-size:2rem;margin-bottom:12px">🌾</div>
+      <h3 style="color:var(--ice);font-size:1.05rem;margin-bottom:10px">farm-list-diff</h3><p style="color:var(--silver2);font-size:.88rem">Explains in plain sentences what changed between two versions of a farm boundary list.</p>
+      <div class="pr-tags" style="margin-top:16px"><span class="pr-tag">Python</span><span class="pr-tag">GeoJSON</span><span class="pr-tag">Data</span></div>
+      <div style="margin-top:16px;color:var(--gold);font-weight:700;font-size:.82rem">View code on GitHub →</div></div>
+    </a>
+    <a class="pr-card hov" href="https://github.com/osman-haider/Decision-Tree-Stream" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none">
+      <div style="padding:24px"><div style="font-size:2rem;margin-bottom:12px">🌳</div>
+      <h3 style="color:var(--ice);font-size:1.05rem;margin-bottom:10px">Decision-Tree-Stream</h3><p style="color:var(--silver2);font-size:.88rem">Deep decision trees that merge similar nodes to generalise better, for classification and regression.</p>
+      <div class="pr-tags" style="margin-top:16px"><span class="pr-tag">Python</span><span class="pr-tag">Machine learning</span></div>
+      <div style="margin-top:16px;color:var(--gold);font-weight:700;font-size:.82rem">View code on GitHub →</div></div>
+    </a>
 </div>
 <div class="filter-wrap" id="filters">
   <button class="ftab on" data-cat="all">All</button>
@@ -132,14 +171,15 @@ footer{background:var(--ink2);border-top:1px solid var(--edge);padding:32px clam
   <button class="ftab" data-cat="saas">SaaS / App</button>
   <button class="ftab" data-cat="vision">Computer Vision</button>
 </div>
+<h2 style="max-width:1400px;margin:30px auto 24px;padding:0 clamp(16px,5vw,60px)">Client work</h2>
 <div class="pr-grid" id="prGrid"></div>
-<div class="fv-mid">
-  <div class="fv-mid-inner reveal">
-    <div><div class="fvm-t">Want a similar project?</div><div class="fvm-s">Order on Fiverr for <em>secure payment</em> & <em>guaranteed delivery</em></div></div>
-    <a href="https://www.fiverr.com/usmanhaider167" target="_blank" class="btn-fv">Hire Me on Fiverr →</a>
-  </div>
+<div style="text-align:center;padding:0 20px 90px;position:relative;z-index:1">
+  <h2 style="font-size:1.8rem;margin-bottom:12px">Open to remote roles and projects</h2>
+  <p style="color:var(--silver2);margin-bottom:24px">$20 / hour. I reply within 24 hours.</p>
+  <a href="Usman-Haider-Resume.pdf" download class="nav-cta" style="display:inline-block;padding:13px 26px;border-radius:10px;margin:6px">Download Resume</a>
+  <a href="index.html#contact" style="display:inline-block;padding:13px 26px;border-radius:10px;border:1px solid var(--edge2);color:var(--ice);margin:6px">Contact Me</a>
 </div>
-<footer><div class="foot-inner"><a class="foot-logo" href="/">UH.</a><div class="foot-copy">© 2026 Usman Haider</div><a href="https://www.fiverr.com/usmanhaider167" target="_blank" class="foot-fv">Hire on Fiverr ↗</a></div></footer>
+<footer><div class="foot-inner"><a class="foot-logo" href="index.html">UH.</a><div class="foot-copy">© 2026 Usman Haider</div><a href="https://www.fiverr.com/usmanhaider167" target="_blank" class="foot-fv">Hire on Fiverr ↗</a></div></footer>
 <script>
 const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
 let rx=0,ry=0,cx=0,cy=0;
@@ -248,5 +288,8 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   document.head.appendChild(s);
 })();
 </script>
+<style>.mham{display:none}@media(max-width:700px){.mham{display:block;background:none;border:0;color:var(--ice);font-size:1.6rem;cursor:pointer;padding:4px 8px;margin-left:auto}
+.nav-links.open{display:flex!important;flex-direction:column;align-items:flex-start;position:fixed;top:64px;left:0;right:0;padding:16px 24px;background:#05070f;border-bottom:1px solid var(--edge);z-index:999}}</style>
+<script>document.querySelector('.mham').addEventListener('click',()=>document.querySelector('.nav-links').classList.toggle('open'));</script>
 </body>
 </html>
