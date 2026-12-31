@@ -1,11 +1,11 @@
 ﻿# robots.txt — Usman Haider Portfolio
-# https://osman-haider.github.io
+# https://usmanlabs.dev
 
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://osman-haider.github.io/sitemap.xml
+Sitemap: https://usmanlabs.dev/sitemap.xml
 
 # Disallow any future admin/private paths
 Disallow: /admin/
